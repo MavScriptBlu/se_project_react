@@ -66,10 +66,6 @@ function App() {
     setActiveModal("delete-item");
   };
 
-  /* 
-  IMPORTANT: For proper card deletion functionality, 
-  please follow the deployment instructions in the README file.
-*/
   // Function to handle deletion of a card
   const handleDeleteCard = async () => {
     if (!cardToDelete) return;
@@ -103,7 +99,6 @@ function App() {
     setIsSubmitted(true);
 
     const newGarment = {
-      _id: Math.max(...clothingItems.map((item) => item._id)) + 1,
       name: values.name,
       weather: values.weather.toLowerCase(),
       imageUrl: values.imageUrl,
